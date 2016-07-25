@@ -18,167 +18,167 @@ Welcome to the ML_School_Tasks wiki!
 1. В случае когда пользователь_1 не ставил лайки в прошлом, пробовать соотнести его с другим(-и) пользователем_2, чтобы посмотреть коррелируют ли их признаки. На основаниях предпочтений пользователя_2(-ей), воспользоваться Softmax функцией для признаков фильмов лайкнутых пользователем_2(-ми) и прогнозируемым фильмом.
 
 ## Задание 1
-The mean amount of likes: 106.054337464
-Amount of films with more than 5 likes: 4524
+### The mean amount of likes: 106.054337464
+### Amount of films with more than 5 likes: 4524
 
 ## Задание 2
 
-The result of analysis for the first part of Task 2.
-The 10 label means films where genre is unknown
-0.0     46557
-1.0     52410
-2.0     18785
-3.0     35717
-4.0      9560
-5.0     20272
-6.0      9183
-7.0      6891
-8.0      3204
-9.0         6
-10.0    35011
+### The result of analysis for the first part of Task 2.
+### The 10 label means films where genre is unknown
+* 0.0     46557
+* 1.0     52410
+* 2.0     18785
+* 3.0     35717
+* 4.0      9560
+* 5.0     20272
+* 6.0      9183
+* 7.0      6891
+* 8.0      3204
+* 9.0         6
+* 10.0    35011
 
 
-Amount of unknown genre: 35011
+### Amount of unknown genre: 35011
 
 
 The result of analysis for the second part of Task 2.
 
 
-The channel is: 70efdf2ec9b086079795c442636b55fb
-genre 0: 684
-genre 1: 99
-genre 2: 494
-genre 3: 332
-genre 4: 213
-genre 5: 29
-genre 6: 0
-genre 7: 0
-genre 8: 0
-genre 9: 0
-genre 10: 2768
+### The channel is: 70efdf2ec9b086079795c442636b55fb
+* genre 0: 684
+* genre 1: 99
+* genre 2: 494
+* genre 3: 332
+* genre 4: 213
+* genre 5: 29
+* genre 6: 0
+* genre 7: 0
+* genre 8: 0
+* genre 9: 0
+* genre 10: 2768
 
 
-The channel is: 6f4922f45568161a8cdf4ad2299f6d23
-genre 0: 334
-genre 1: 380
-genre 2: 472
-genre 3: 200
-genre 4: 257
-genre 5: 4
-genre 6: 29
-genre 7: 0
-genre 8: 0
-genre 9: 0
-genre 10: 1249
+### The channel is: 6f4922f45568161a8cdf4ad2299f6d23
+* genre 0: 334
+* genre 1: 380
+* genre 2: 472
+* genre 3: 200
+* genre 4: 257
+* genre 5: 4
+* genre 6: 29
+* genre 7: 0
+* genre 8: 0
+* genre 9: 0
+* genre 10: 1249
 
 
-The channel is: c0c7c76d30bd3dcaefc96f40275bdc0a
-genre 0: 50
-genre 1: 391
-genre 2: 315
-genre 3: 0
-genre 4: 12
-genre 5: 0
-genre 6: 1095
-genre 7: 0
-genre 8: 0
-genre 9: 0
-genre 10: 1394
+### The channel is: c0c7c76d30bd3dcaefc96f40275bdc0a
+* genre 0: 50
+* genre 1: 391
+* genre 2: 315
+* genre 3: 0
+* genre 4: 12
+* genre 5: 0
+* genre 6: 1095
+* genre 7: 0
+* genre 8: 0
+* genre 9: 0
+* genre 10: 1394
 
 
-The channel is: c74d97b01eae257e44aa9d5bade97baf
-genre 0: 2364
-genre 1: 1689
-genre 2: 873
-genre 3: 496
-genre 4: 366
-genre 5: 209
-genre 6: 13
-genre 7: 0
-genre 8: 0
-genre 9: 0
-genre 10: 2047
+### The channel is: c74d97b01eae257e44aa9d5bade97baf
+* genre 0: 2364
+* genre 1: 1689
+* genre 2: 873
+* genre 3: 496
+* genre 4: 366
+* genre 5: 209
+* genre 6: 13
+* genre 7: 0
+* genre 8: 0
+* genre 9: 0
+* genre 10: 2047
 
 
-The channel is: 98f13708210194c475687be6106a3b84
-genre 0: 1882
-genre 1: 1256
-genre 2: 1806
-genre 3: 3
-genre 4: 6
-genre 5: 0
-genre 6: 46
-genre 7: 0
-genre 8: 1
-genre 9: 0
-genre 10: 1079
+### The channel is: 98f13708210194c475687be6106a3b84
+* genre 0: 1882
+* genre 1: 1256
+* genre 2: 1806
+* genre 3: 3
+* genre 4: 6
+* genre 5: 0
+* genre 6: 46
+* genre 7: 0
+* genre 8: 1
+* genre 9: 0
+* genre 10: 1079
 
 
-The channel is: f90f2aca5c640289d0a29417bcb63a37
-genre 0: 507
-genre 1: 281
-genre 2: 76
-genre 3: 71
-genre 4: 0
-genre 5: 0
-genre 6: 13
-genre 7: 0
-genre 8: 21
-genre 9: 0
-genre 10: 2068
+### The channel is: f90f2aca5c640289d0a29417bcb63a37
+* genre 0: 507
+* genre 1: 281
+* genre 2: 76
+* genre 3: 71
+* genre 4: 0
+* genre 5: 0
+* genre 6: 13
+* genre 7: 0
+* genre 8: 21
+* genre 9: 0
+* genre 10: 2068
 
 
-The channel is: 5c936263f3428a40227908d5a3847c0b
-genre 0: 1187
-genre 1: 546
-genre 2: 380
-genre 3: 4
-genre 4: 0
-genre 5: 0
-genre 6: 6
-genre 7: 0
-genre 8: 0
-genre 9: 0
-genre 10: 360
+### The channel is: 5c936263f3428a40227908d5a3847c0b
+* genre 0: 1187
+* genre 1: 546
+* genre 2: 380
+* genre 3: 4
+* genre 4: 0
+* genre 5: 0
+* genre 6: 6
+* genre 7: 0
+* genre 8: 0
+* genre 9: 0
+* genre 10: 360
 
 
-The channel is: 4e732ced3463d06de0ca9a15b6153677
-genre 0: 31
-genre 1: 1198
-genre 2: 282
-genre 3: 124
-genre 4: 13
-genre 5: 0
-genre 6: 3
-genre 7: 0
-genre 8: 0
-genre 9: 0
-genre 10: 877
+### The channel is: 4e732ced3463d06de0ca9a15b6153677
+* genre 0: 31
+* genre 1: 1198
+* genre 2: 282
+* genre 3: 124
+* genre 4: 13
+* genre 5: 0
+* genre 6: 3
+* genre 7: 0
+* genre 8: 0
+* genre 9: 0
+* genre 10: 877
 
 
-The channel is: 1ff1de774005f8da13f42943881c655f
-genre 0: 73
-genre 1: 157
-genre 2: 23
-genre 3: 111
-genre 4: 70
-genre 5: 3500
-genre 6: 0
-genre 7: 0
-genre 8: 0
-genre 9: 0
-genre 10: 1919
+### The channel is: 1ff1de774005f8da13f42943881c655f
+* genre 0: 73
+* genre 1: 157
+* genre 2: 23
+* genre 3: 111
+* genre 4: 70
+* genre 5: 3500
+* genre 6: 0
+* genre 7: 0
+* genre 8: 0
+* genre 9: 0
+* genre 10: 1919
 
 
-The channel is: 1f0e3dad99908345f7439f8ffabdffc4
-genre 0: 1138
-genre 1: 2913
-genre 2: 1750
-genre 3: 0
-genre 4: 13
-genre 5: 0
-genre 6: 487
-genre 7: 0
-genre 8: 0
-genre 9: 0
-genre 10: 2047
+### The channel is: 1f0e3dad99908345f7439f8ffabdffc4
+* genre 0: 1138
+* genre 1: 2913
+* genre 2: 1750
+* genre 3: 0
+* genre 4: 13
+* genre 5: 0
+* genre 6: 487
+* genre 7: 0
+* genre 8: 0
+* genre 9: 0
+* genre 10: 2047
